@@ -1,0 +1,27 @@
+/*Optional Media Query For really small screens (phones)*/
+@media (max-width: 480px) {
+  #root {
+    margin: 20px;
+    padding: 15px;
+  }
+
+}
+
+
+
+
+
+html,body{
+  background: rgb(183, 142, 221);
+ 
+}
+
+#root{
+ background-color: #c6dff4;
+  max-width: 500px;/* container won’t be too wide */
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+}
